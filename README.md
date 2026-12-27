@@ -39,12 +39,7 @@
 | ![T-ONE 桌面端](assets/t-one-history-desktop.png) | ![实盘模拟账户桌面端](assets/account-overview-desktop.png) |
 | T-ONE 历史与单日详情 | 账户概览与当前持仓 |
 
-<p align="center">
-  <img src="assets/t-one-history-mobile.png" alt="T-ONE 手机端" width="300" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/account-overview-mobile.png" alt="实盘模拟账户手机端" width="300" />
-</p>
-<p align="center"><sub>手机端同样可用。T-ONE 截图为 2026-12-24 复盘，账户截图为 2026-12-25 收盘快照。</sub></p>
+<p align="center"><sub>截图为当前 live 页面：T-ONE 为 2026-12-24 复盘，账户为 2026-12-25 收盘快照。</sub></p>
 
 ---
 
