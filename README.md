@@ -11,7 +11,9 @@
 
 </div>
 
-> 免费公开的是每个交易日收盘后的**历史数据**。当天 12:00 发布的**盘中实时数据**，请扫码添加微信获取。
+> **免费公开的是每个交易日收盘后的历史数据。当天 12:00 发布的盘中实时数据与当日实时推荐清单需解锁查看。**
+>
+> 👉 **[点击进入 T-ONE 实时页面（需解锁）](https://ir.stellarmistway.com/IRAI/t-one/)** —— 扫码添加微信，联系解锁 / 获取**当日实时推荐清单**。
 
 **在线查看：** [T-ONE 示例](https://yanwenzong1-pixel.github.io/xinlan-market-recap/T-one/html/2026-12-24-20-20%25.html) · [实盘模拟账户](https://yanwenzong1-pixel.github.io/xinlan-market-recap/account-overview.html) · [GitHub 仓库](https://github.com/yanwenzong1-pixel/xinlan-market-recap)
 
@@ -87,7 +89,7 @@ T-ONE 是每天收盘后的复盘表。每个交易日收盘后，系统会把�
 
 ### 想看当天的实时数据？
 
-公开仓库只提供**收盘后已验证的历史数据**。如果你需要**当天 12:00 发布的盘中实时数据**，请扫码添加微信，见下方「实时数据」。
+公开仓库只提供**收盘后已验证的历史数据**。当天 **12:00** 的盘中实时数据与**当日实时推荐清单**，请先 **[点击进入 T-ONE 实时页面](https://ir.stellarmistway.com/IRAI/t-one/)（需解锁）**；解锁或获取清单请扫码添加微信（见下方「实时数据与联系」）。
 
 ---
 
@@ -144,7 +146,7 @@ T-ONE 是每天收盘后的复盘表。每个交易日收盘后，系统会把�
 | 时间 | 更新内容 |
 | --- | --- |
 | 每个交易日收盘后 | T-ONE 复盘、实盘模拟账户概览与当前持仓 |
-| 当天 12:00 | 盘中实时数据，通过微信获取 |
+| 当天 12:00 | 盘中实时数据与当日实时推荐清单（[实时页面](https://ir.stellarmistway.com/IRAI/t-one/) 需解锁；微信联系） |
 
 - 只更新**已经验证**的数据；未验证的日期不会发布。
 - 具体数据日期以页面上的「数据日」或「验证日」标注为准。
@@ -155,12 +157,19 @@ T-ONE 是每天收盘后的复盘表。每个交易日收盘后，系统会把�
 ## 实时数据与联系
 
 公开仓库免费提供的是**收盘后已验证的历史数据**，适合做参考、复盘和回测。  
-如果你需要**当天 12:00 发布的盘中实时数据**，或者想交流量化与复盘，欢迎扫码添加微信：
+如果你需要**当天 12:00 发布的盘中实时数据**，或者想交流量化与复盘，欢迎点击实时页面并扫码添加微信，解锁或获取当日实时推荐清单：
+
+<h3 align="center">👉 <a href="https://ir.stellarmistway.com/IRAI/t-one/">点击进入 T-ONE 实时页面（需解锁）</a></h3>
+<p align="center">
+  <a href="https://ir.stellarmistway.com/IRAI/t-one/"><img src="https://img.shields.io/badge/T--ONE%20LIVE-%E7%82%B9%E5%87%BB%E6%9F%A5%E7%9C%8B-FF4D00?style=for-the-badge&labelColor=111827" alt="点击查看 T-ONE 实时页面（需解锁）" /></a>
+</p>
+<p align="center"><b>获取当日实时推荐清单：</b>点击上方地址进入实时页面（需解锁）→ 扫码添加微信，联系解锁 / 获取。</p>
+<p align="center"><a href="https://ir.stellarmistway.com/IRAI/t-one/">https://ir.stellarmistway.com/IRAI/t-one/</a></p>
 
 <p align="center">
   <img src="assets/wechat-qr.jpg" alt="微信二维码" width="260" />
 </p>
-<p align="center"><sub>扫码添加微信 · 获取实时盘中数据</sub></p>
+<p align="center"><sub>扫码添加微信 · 解锁 / 获取当日实时推荐清单</sub></p>
 
 ---
 
